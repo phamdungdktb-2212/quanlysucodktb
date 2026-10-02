@@ -1,0 +1,6 @@
+{
+  "name": "Hệ thống Báo cáo và Phân tích sự cố",
+  "description": "Hệ thống phân tích sự cố y khoa và tình huống suýt xảy ra dựa trên Thông tư 43/2018/TT-BYT, giúp cải thiện an toàn người bệnh và chất lượng bệnh viện.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
